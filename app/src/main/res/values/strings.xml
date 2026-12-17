@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Live QR</string>
+    <string name="xposed_description">端到端加密实时二维码客户端与虚拟摄像头注入模块</string>
+</resources>
